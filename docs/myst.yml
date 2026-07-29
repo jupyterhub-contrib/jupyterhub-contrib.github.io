@@ -1,0 +1,19 @@
+version: 1
+extends:
+  - footer.yml
+project:
+  title: JupyterHub Community Contributions
+  description: A landing page for the jupyterhub-contrib organization
+  github: https://github.com/jupyterhub-contrib
+  license: CC-BY-4.0
+  plugins:
+    - https://github.com/myst-contrib/myst-listing/releases/latest/download/plugin.mjs
+  # index.md and repos.yml are generated at build time by noxfile.py (see README.md)
+  toc:
+    - file: index.md
+    - file: repositories.md
+site:
+  options:
+    logo_text: JupyterHub Community Contributions
+    internal_domains: contrib.hub.jupyter.org
+  template: book-theme
