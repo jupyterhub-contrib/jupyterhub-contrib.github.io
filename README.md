@@ -9,7 +9,7 @@ The site is a small [MyST Markdown](https://mystmd.org) project in `docs/` with 
 - `docs/index.md` mirrors the [org-wide README](https://github.com/jupyterhub-contrib/.github/blob/main/profile/README.md).
 - `docs/repos.yml` lists the org's repositories (via the `gh` CLI), and `docs/repositories.md` renders it as a table with the [myst-listing](https://github.com/myst-contrib/myst-listing) plugin.
 
-The [deploy workflow](.github/workflows/deploy.yml) rebuilds on push and daily.
+The [deploy workflow](.github/workflows/deploy.yml) rebuilds on push and on a daily CRON job.
 
 To update the content of the site, edit the org README in [`jupyterhub-contrib/.github`](https://github.com/jupyterhub-contrib/.github) and then wait for the next build.
 
