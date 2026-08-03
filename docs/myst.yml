@@ -8,6 +8,7 @@ project:
   license: CC-BY-4.0
   plugins:
     - https://github.com/myst-contrib/myst-listing/releases/latest/download/plugin.mjs
+    - https://github.com/jupyter-book/myst-plugins/releases/download/footer-latest/index.mjs
   # index.md and repos.yml are generated at build time by noxfile.py (see README.md)
   toc:
     - file: index.md
@@ -17,3 +18,10 @@ site:
     logo_text: JupyterHub Community Contributions
     internal_domains: contrib.hub.jupyter.org
   template: book-theme
+  nav:
+    - title: JupyterHub
+      url: https://hub.jupyter.org
+    - title: Docs
+      url: https://jupyterhub.readthedocs.io
+  parts:
+    footer: footer.md
